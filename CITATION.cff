@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use or refer to this essay, please cite it as below."
+title: "Algorithmic Discrimination and the Evolution of the EU Regulatory Framework"
+type: generic
+authors:
+  - family-names: "Rubio Espiñeira"
+    given-names: "Carla"
+date-released: 2026-01-09
+license: CC-BY-4.0
+repository-code: "https://github.com/carlarubesp/eu-algorithmic-discrimination"
+keywords:
+  - algorithmic discrimination
+  - AI Act
+  - GDPR
+  - EU law
+  - fairness
