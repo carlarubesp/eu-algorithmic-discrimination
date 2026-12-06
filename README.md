@@ -34,11 +34,11 @@ Automated decision-making systems are now used in high-stakes areas such as recr
   year         = {2026},
   month        = jan,
   howpublished = {Course essay, Business Law and Data Processing, Universit{\`a} degli Studi dell'Aquila},
-  url          = {https://github.com/carlarubesp/academic-writing}
+  url          = {https://github.com/carlarubesp/eu-algorithmic-discrimination}
 }
 ```
 
-APA: Rubio Espiñeira, C. (2026). *Algorithmic discrimination and the evolution of the EU regulatory framework* [Course essay, Università degli Studi dell'Aquila]. GitHub. https://github.com/carlarubesp/academic-writing
+APA: Rubio Espiñeira, C. (2026). *Algorithmic discrimination and the evolution of the EU regulatory framework* [Course essay, Università degli Studi dell'Aquila]. GitHub. https://github.com/carlarubesp/eu-algorithmic-discrimination
 
 ## License
 
